@@ -263,9 +263,6 @@ linters:
         path: ^internal/coreinternal/
       - linters:
           - errcheck
-        path: ^internal/k8sinventory/
-      - linters:
-          - errcheck
         path: ^pkg/expohisto/
       - linters:
           - errcheck
@@ -377,9 +374,6 @@ linters:
         path: ^receiver/receivercreator/
       - linters:
           - errcheck
-        path: ^receiver/skywalkingreceiver/
-      - linters:
-          - errcheck
         path: ^receiver/snmpreceiver/
       - linters:
           - errcheck
@@ -399,9 +393,6 @@ linters:
       - linters:
           - errcheck
         path: ^receiver/windowseventlogreceiver/
-      - linters:
-          - errcheck
-        path: ^receiver/zipkinreceiver/
       - linters:
           - errcheck
         path: ^testbed/
@@ -524,10 +515,6 @@ linters:
         text: (ReadAll)
       - linters:
           - forbidigo
-        path: ^receiver/apachesparkreceiver/
-        text: (ReadAll)
-      - linters:
-          - forbidigo
         path: ^receiver/awscontainerinsightreceiver/
         text: (NewScanner|ReadAll)
       - linters:
@@ -644,10 +631,6 @@ linters:
         text: (ReadAll)
       - linters:
           - forbidigo
-        path: ^receiver/skywalkingreceiver/
-        text: (ReadAll)
-      - linters:
-          - forbidigo
         path: ^receiver/snmpreceiver/
         text: (BulkWalkAll|WalkAll)
       - linters:
@@ -718,9 +701,6 @@ linters:
       - linters:
           - exhaustive
         path: ^processor/isolationforestprocessor/
-      - linters:
-          - exhaustive
-        path: ^processor/transformprocessor/
       - linters:
           - exhaustive
         path: ^receiver/datadogreceiver/
@@ -866,9 +846,6 @@ linters:
         path: ^processor/schemaprocessor/
       - linters:
           - forcetypeassert
-        path: ^processor/transformprocessor/
-      - linters:
-          - forcetypeassert
         path: ^receiver/activedirectoryinvreceiver/
       - linters:
           - forcetypeassert
@@ -908,9 +885,6 @@ linters:
         path: ^receiver/k8seventsreceiver/
       - linters:
           - forcetypeassert
-        path: ^receiver/k8sobjectsreceiver/
-      - linters:
-          - forcetypeassert
         path: ^receiver/libhoneyreceiver/
       - linters:
           - forcetypeassert
@@ -927,9 +901,6 @@ linters:
       - linters:
           - forcetypeassert
         path: ^receiver/receivercreator/
-      - linters:
-          - forcetypeassert
-        path: ^receiver/skywalkingreceiver/
       - linters:
           - forcetypeassert
         path: ^receiver/snmpreceiver/
